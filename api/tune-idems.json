@@ -1,0 +1,159 @@
+{
+  "array": [
+    {
+      "id": 0,
+      "type": 25,
+      "selector": 42,
+      "tuneId": 1009,
+      "name": "Нитро 2Х",
+      "imageId": "t_nitro_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 1,
+      "type": 25,
+      "selector": 42,
+      "tuneId": 1008,
+      "name": "Нитро 5Х",
+      "imageId": "t_nitro_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 2,
+      "type": 25,
+      "selector": 42,
+      "tuneId": 1010,
+      "name": "Нитро 10Х",
+      "imageId": "t_nitro_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 3,
+      "type": -1,
+      "selector": 36,
+      "tuneId": 3,
+      "name": "Коробка",
+      "imageId": "t_box_in_details_list_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 4,
+      "type": 15,
+      "selector": 36,
+      "tuneId": 0,
+      "name": "COMFORT",
+      "imageId": "t_differential_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 5,
+      "type": 15,
+      "selector": 36,
+      "tuneId": 1,
+      "name": "SPORT",
+      "imageId": "t_differential_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 6,
+      "type": 15,
+      "selector": 36,
+      "tuneId": 2,
+      "name": "DRIFT",
+      "imageId": "t_differential_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 7,
+      "type": 15,
+      "selector": 36,
+      "tuneId": 3,
+      "name": "SPORT+",
+      "imageId": "t_differential_icon",
+      "currency": 1,
+      "def": 1
+    },
+    {
+      "id": 8,
+      "type": -1,
+      "selector": 37,
+      "tuneId": 8,
+      "name": "Коробка",
+      "imageId": "t_box_in_details_list_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 9,
+      "type": 16,
+      "selector": 37,
+      "tuneId": 0,
+      "name": "COMFORT",
+      "imageId": "t_brakers_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 10,
+      "type": 16,
+      "selector": 37,
+      "tuneId": 1,
+      "name": "SPORT",
+      "imageId": "t_brakers_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 11,
+      "type": 16,
+      "selector": 37,
+      "tuneId": 2,
+      "name": "DRIFT",
+      "imageId": "t_brakers_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 12,
+      "type": 16,
+      "selector": 37,
+      "tuneId": 3,
+      "name": "SPORT+",
+      "imageId": "t_brakers_icon",
+      "currency": 1,
+      "def": 1
+    },
+    {
+      "id": 13,
+      "type": -1,
+      "selector": 38,
+      "tuneId": 13,
+      "name": "Коробка",
+      "imageId": "t_box_in_details_list_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 14,
+      "type": 17,
+      "selector": 38,
+      "tuneId": 0,
+      "name": "COMFORT",
+      "imageId": "t_air_filter_icon",
+      "currency": 0,
+      "def": 1
+    },
+    {
+      "id": 15,
+      "type": 17,
+      "selector": 38,
+      "tuneId": 1,
+      "name": "SPORT",
+      "imageId": "t_air_filter_icon",
